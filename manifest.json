@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Escape Hatch",
+  "version": "0.1.0",
+  "description": "Automatically replaces partisan phrases on .gov pages with neutral alternatives, per the Hatch Act.",
+  "permissions": ["storage"],
+  "host_permissions": ["*://*.gov/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.gov/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "options_page": "options.html",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Escape Hatch"
+  }
+}

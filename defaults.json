@@ -1,0 +1,8 @@
+[
+  { "find": "Due to the Radical Left Democrat shutdown", "replace": "Due to the government shutdown" },
+  { "find": "Democrat-led government shutdown", "replace": "government shutdown" },
+  { "find": "Radical Left", "replace": "political faction" },
+  { "find": "Democrats Have Shut Down the Government", "replace": "The government is shut down" },
+  { "find": "Democrats' Government Shutdown", "replace": "government shutdown" },
+  { "find": "The Trump Administration is working to reopen the government for the American people.", "replace": "The administration is working to reopen the government." }
+]
